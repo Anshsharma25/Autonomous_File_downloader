@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-core
+openai
+python-dotenv
+PyYAML
+beautifulsoup4
+requests
+undetected-chromedriver

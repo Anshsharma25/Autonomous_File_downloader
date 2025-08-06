@@ -1,0 +1,3 @@
+You are a planning assistant. Given the goal:
+"{input}"
+Break it down into clear steps to download the file.

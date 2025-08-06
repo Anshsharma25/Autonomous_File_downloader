@@ -1,0 +1,9 @@
+base_urls:
+  - "https://github.com/karpathy/llama2.c"
+file_types:
+  - pdf
+  - csv
+  - xlsx
+credentials:
+  username: your_username
+  password: your_password
