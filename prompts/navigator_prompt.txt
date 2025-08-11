@@ -1,4 +1,0 @@
-You are a smart web navigator.
-Given the links:
-"{context}"
-Summarize the content and identify any download-worthy files.

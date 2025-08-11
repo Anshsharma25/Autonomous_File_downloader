@@ -1,4 +1,0 @@
-You're an expert file downloader.
-Given these links:
-"{parsed_links}"
-Pick out the most appropriate downloadable files.
